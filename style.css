@@ -1,0 +1,134 @@
+body {
+    color: rgba(3, 24, 31, 0.986);
+    margin: 0;
+    text-align: center;
+    background-repeat: no-repeat;
+   
+    background-color: rgb(231, 224, 224) ;
+    
+}
+.leader{
+    font-size: 30px;
+    font-weight: 850;
+    font-family: 'Happy Monkey';
+}
+
+#hero{
+    background-image: url("/images/osun-logo.jpg");
+    background-size: contain;
+    padding: 10px 0px 50px 0px;
+    text-align: center;
+    color: black;
+    text-shadow: 5px 5px 5px rgba(1, 189, 247, 0.986);
+    font-size: 50px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+     font-family: 'Orbitron', sans-serif;
+
+}
+
+.header{
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+    width: auto;
+    margin: -35px auto;
+    text-align: center;
+     font-family: 'Orbitron', sans-serif;
+    
+}
+.img{
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+    width: auto;
+    margin: 0px auto;
+    text-align: center;
+    border-radius: 80px;
+    width: auto;
+    background: rgb(231, 224, 224);
+    
+}
+.note{
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+    width: auto;
+    margin: 0px auto;
+    text-align: center;
+    font-weight: 400;
+    font-size: 19px;
+
+}
+
+
+#first-id {
+    margin-left: -90px;
+}
+
+#sec-id {
+    margin-left: -100px;
+}
+
+#third-id {
+    margin-left: -100px;
+}
+
+.bullet::before {
+    content: "▶";
+    margin-right: 3px;
+}
+
+
+#first-img {
+    border-radius: 100px;
+    border: 2px solid blue;
+    width: auto;
+    
+}
+
+#sec-img {
+    border-radius: 100px;
+    border: 2px solid blue;
+    width: auto;
+}
+
+#third-img {
+    border-radius: 100px;
+    border: 2px solid blue;
+    width: auto;
+}
+
+.cnt-me {
+    margin:-20px 0 20px 0;
+    border: 5px dotted cadetblue;
+    border-radius: 10px;
+    width: 400px;
+    justify-items: start;
+    font-family: 'Happy Monkey';
+    font-weight: 800;
+
+
+}
+h2 {
+    text-align: start;
+    font-family: 'Orbitron', sans-serif;
+}
+ 
+.libutton {
+    width: 100px;
+    padding: 0 0 5px 0;
+    color: blue;
+    background-color: rgba(1, 189, 247, 0.986);
+    border-radius: 30%;
+   
+}
+
+footer{
+    color:whitesmoke;
+    background: rgba(21, 45, 153, 0.986);
+    border-radius: 10px;
+    padding: 15px 0 15px 0;
+    margin: 0;
+}
